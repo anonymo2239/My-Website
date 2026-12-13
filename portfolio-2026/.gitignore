@@ -1,0 +1,8 @@
+# Personal documents: kept only on the live site, never in the public repo
+*.pdf
+assets/*.pdf
+# Working leftovers
+_tmp/
+*.docx
+.DS_Store
+Thumbs.db
